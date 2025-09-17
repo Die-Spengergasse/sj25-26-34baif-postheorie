@@ -1,1 +1,7 @@
 # sj25-26-34baif-postheorie
+
+## 3BAIF
+
+- PLF 2025-11-19
+- PLF 2026-01-07
+- PLF-ersatz 2026-01-21
